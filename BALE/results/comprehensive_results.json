@@ -1,0 +1,77 @@
+{
+  "method": "BALE v4",
+  "avg_jaccard3": 0.7142857142857143,
+  "avg_gp_r2": 0.5184285714285715,
+  "total_pairs": 850,
+  "total_evals": 252,
+  "pairs_saved": 598,
+  "total_bale_time": 84.54,
+  "total_trad_time": 192.09,
+  "avg_speedup": 2.272178850248403,
+  "avg_efficiency": 1.497974745540362,
+  "heuristic_comparison": {
+    "Random": 0.20428571428571426,
+    "Corr": 0.29999999999999993,
+    "MI": 0.4142857142857143,
+    "RF-Imp": 0.7142857142857143,
+    "1D-ALE": 0.7142857142857143
+  },
+  "per_dataset": {
+    "wine_red": {
+      "j3": 0.5,
+      "time": 8.34,
+      "trad_time": 13.4,
+      "evals": 12,
+      "pairs": 55,
+      "gp_r2": 0.698
+    },
+    "wine_white": {
+      "j3": 1.0,
+      "time": 8.79,
+      "trad_time": 14.33,
+      "evals": 16,
+      "pairs": 55,
+      "gp_r2": 0.311
+    },
+    "abalone": {
+      "j3": 1.0,
+      "time": 7.33,
+      "trad_time": 7.01,
+      "evals": 14,
+      "pairs": 28,
+      "gp_r2": 0.867
+    },
+    "adult_income": {
+      "j3": 0.5,
+      "time": 16.25,
+      "trad_time": 25.04,
+      "evals": 25,
+      "pairs": 91,
+      "gp_r2": 0.479
+    },
+    "bank_marketing": {
+      "j3": 1.0,
+      "time": 10.59,
+      "trad_time": 20.85,
+      "evals": 36,
+      "pairs": 120,
+      "gp_r2": 0.315
+    },
+    "breast_cancer": {
+      "j3": 0.5,
+      "time": 28.7,
+      "trad_time": 102.06,
+      "evals": 130,
+      "pairs": 435,
+      "gp_r2": 0.432
+    },
+    "air_quality": {
+      "j3": 0.5,
+      "time": 4.54,
+      "trad_time": 9.4,
+      "evals": 19,
+      "pairs": 66,
+      "gp_r2": 0.527
+    }
+  }
+}
